@@ -4,7 +4,7 @@ A lightweight AutoHotkey v2 script for pinpointing exact screen pixel coordinate
 
 ## Features
 
-- **Magnified live view**: Hold `F2` to toggle a zoomed-in window that follows your cursor, showing a high-res magnified capture of the screen around it.
+- **Magnified live view**: press `F2` to toggle a zoomed-in window that follows your cursor, showing a high-res magnified capture of the screen around it.
 - **Exact pixel targeting**: Captures are aligned so the cursor's exact pixel is highlighted with a single-cell crosshair — no more guessing between adjacent pixels.
 - **Live coordinates + color**: Displays the cursor's `(x, y)` position and the pixel's hex color, styled in that pixel's actual color.
 - **Slow-mo cursor**: Automatically reduces mouse speed while active, making it much easier to land on a single pixel precisely.
