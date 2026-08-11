@@ -17,14 +17,14 @@ A lightweight AutoHotkey v2 script for pinpointing exact screen pixel coordinate
 
 ## Usage
 
-1. Run `PixelZoom.ahk` (requires AutoHotkey v2 installed).
+1. Run `pixelCalibration.ahk` (requires AutoHotkey v2 installed).
 2. Press `F2` to toggle the magnifier on/off.
 3. Move your mouse over the pixel you want to inspect — the window shows the magnified view, coordinates, and hex color live.
 4. Press `Esc` to exit the script.
 
 ## Configuration
 
-Open `PixelZoom.ahk` and adjust the constants at the top:
+Open `pixelCalibration.ahk` and adjust the constants at the top:
 
 | Variable | Description | Default |
 |---|---|---|
